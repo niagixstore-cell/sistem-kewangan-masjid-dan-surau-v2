@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+.islamic-bg {
+  background-color: #052224;
+  background-image:
+    radial-gradient(at 20% 0, #d4af5721, #0000 50%),
+    radial-gradient(at 85% 15%, #14767047, #0000 55%),
+    radial-gradient(at 50% 100%, #0c4a4859, #0000 60%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af57' stroke-opacity='0.065' stroke-width='0.8'%3E%3Cpath d='M36 4 L44 20 L60 12 L52 28 L68 36 L52 44 L60 60 L44 52 L36 68 L28 52 L12 60 L20 44 L4 36 L20 28 L12 12 L28 20 Z'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+}
+
+.gold-card {
+  background: linear-gradient(155deg, #0d3e41eb, #07282bf5);
+  border: 1px solid #d4af5752;
+  box-shadow: 0 10px 30px #000c0e61, inset 0 1px #f3d99924;
+}
+
+.gold-card-emerald {
+  background: linear-gradient(145deg, #21593c, #15402b 55%, #0e2d1f);
+  border: 1px solid #e2c0727a;
+  box-shadow: 0 12px 28px #000e0a66, inset 0 1px #f3d99940;
+}
+
+.gold-card-teal {
+  background: linear-gradient(145deg, #125861, #0b4149 55%, #072e34);
+  border: 1px solid #e2c0727a;
+  box-shadow: 0 12px 28px #000e1066, inset 0 1px #f3d99940;
+}
+
+.gold-card-amber {
+  background: linear-gradient(145deg, #ab8339, #876427 58%, #634719);
+  border: 1px solid #f3d999a6;
+  box-shadow: 0 12px 28px #120c006b, inset 0 1px #ffecb359;
+}
+
+.gold-card-ruby {
+  background: linear-gradient(145deg, #6b2630, #4d1921 58%, #361016);
+  border: 1px solid #e2c07273;
+  box-shadow: 0 12px 28px #1204086b, inset 0 1px #f3d99933;
+}
+
+.gold-btn {
+  color: #052224;
+  background: linear-gradient(135deg, #e7c777, #c99e42 55%, #ae812a);
+  border: 1px solid #ffeebaa6;
+  box-shadow: 0 6px 18px #c99e4247;
+}
+.gold-btn:hover {
+  background: linear-gradient(135deg, #f2d58b, #d6ac4f 55%, #bc8e32);
+}
+
+.gold-pill-btn {
+  color: #f3d999;
+  background: #062426b8;
+  border: 1px solid #d4af5780;
+}
+.gold-pill-btn:hover {
+  background: #d4af5729;
+  border-color: #f3d999d9;
+}
+
+.gold-input {
+  color: #f5f1e6;
+  background-color: #041c1ec7;
+  border: 1px solid #d4af574d;
+}
+.gold-input::placeholder {
+  color: #789a98;
+}
+.gold-input:focus {
+  border-color: #e5c16c;
+  outline: none;
+  box-shadow: 0 0 0 3px #d4af5729;
+}
+.gold-input option {
+  color: #f5f1e6;
+  background-color: #082e31;
+}
+
+.text-gold-gradient {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(#fae7b2, #dfba64 55%, #b98e35);
+  -webkit-background-clip: text;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #041a1c80;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4af5759;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af5799;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body,
+  .islamic-bg {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
